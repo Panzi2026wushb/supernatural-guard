@@ -28,7 +28,7 @@ public class GuardEntry implements IXposedHookLoadPackage {
     private static final String TAG = "SupernaturalGuard";
 
     /** 要挂的游戏包名，改成真实的 */
-    private static final String TARGET_PKG = "com.xxx.supernatural";
+    private static final String TARGET_PKG = "com.pi.czrxdfirst";
 
     private static final String[] ROOT_PATHS = {
             "/system/bin/su", "/system/xbin/su", "/sbin/su", "/su/bin/su",
