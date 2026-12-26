@@ -70,8 +70,8 @@ public class GuardEntry implements IXposedHookLoadPackage {
         hookInstalledPackages();
         hookSignature();
         hookFrameworkClassLookup();
-        hookOkHttp();
-        hookHttpUrlConnection();
+// hookOkHttp();
+// hookHttpUrlConnection();
     }
 
     /* 1. 调试检测 */
