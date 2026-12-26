@@ -251,7 +251,7 @@ public class GuardEntry implements IXposedHookLoadPackage {
                             if (!(res instanceof PackageInfo)) return;
                             try {
                                 PackageInfo pi = (PackageInfo) res;
-                                Signature fake = XposedHelpers.newInstance(Signature.class,
+                                Signature fake = (Signature) XposedHelpers.newInstance(Signature.class,
                                         (Object) new byte[]{1, 2, 3, 4});
                                 pi.signatures = new Signature[]{fake};
                             } catch (Throwable ignored) {}
